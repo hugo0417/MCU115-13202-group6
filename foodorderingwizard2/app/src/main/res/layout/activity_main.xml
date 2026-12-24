@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="FastFood Order Wizard"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginBottom="12dp"/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <Button
+            android:id="@+id/btnMainMeal"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Choose Main Meal" />
+
+        <Button
+            android:id="@+id/btnSideDishes"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Choose Side Dishes" />
+
+        <Button
+            android:id="@+id/btnDrink"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Choose Drink" />
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/tvCurrentSelection"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Current Selection:\nMain: None\nSides: None\nDrink: None"
+        android:padding="12dp"
+        android:background="#EEEEEE"
+        android:layout_marginVertical="12dp"/>
+
+    <!-- 用來顯示 4 個 Fragment 的容器 -->
+    <androidx.viewpager2.widget.ViewPager2
+        android:id="@+id/viewPager"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"/>
+
+</LinearLayout>
