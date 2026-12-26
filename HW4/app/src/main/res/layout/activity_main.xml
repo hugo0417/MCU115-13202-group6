@@ -1,0 +1,33 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:id="@+id/homeLayout"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:gravity="center_horizontal">
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="FastFood Order Wizard" android:textSize="24sp" android:textStyle="bold" android:layout_marginBottom="24dp" />
+        <Button android:id="@+id/btnStartMain" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Choose Main Meal" />
+        <Button android:id="@+id/btnStartSides" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Choose Side Dishes" android:layout_marginTop="8dp" />
+        <Button android:id="@+id/btnStartDrink" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Choose Drink" android:layout_marginTop="8dp" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Current Selection" android:textStyle="bold" android:layout_marginTop="24dp" />
+        <TextView android:id="@+id/tvCurrentSelection" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Your order summary will appear here." android:layout_marginTop="8dp" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/wizardLayout"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:visibility="gone">
+
+        <com.google.android.material.tabs.TabLayout android:id="@+id/tabLayout" android:layout_width="match_parent" android:layout_height="wrap_content" />
+        <androidx.viewpager2.widget.ViewPager2 android:id="@+id/viewPager" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" />
+        <Button android:id="@+id/btnBackHome" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Back to Home" />
+    </LinearLayout>
+</FrameLayout>
